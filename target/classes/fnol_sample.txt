@@ -1,0 +1,20 @@
+PolicyNumber=ABC123
+PolicyholderName=John Doe
+EffectiveDates=01-01-2025 to 01-01-2026
+
+IncidentDate=2026-01-15
+IncidentTime=14:30
+Location=Hyderabad, Telangana
+Description=Rear-end collision at traffic signal
+
+Claimant=John Doe
+ThirdParty=Not Available
+ContactDetails=john.doe@email.com
+
+AssetType=Car
+AssetId=TS09AB1234
+EstimatedDamage=18000
+
+ClaimType=Accident
+AttachmentsProvided=true
+InitialEstimate=18000
